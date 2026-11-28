@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bank Công Đức Lớp thầy Bảo</title>
+<meta name="description" content="Cùng nhau trì tụng 1.000 biến Kinh Vô Lượng Thọ, hồi hướng Hành Trình Về Đất Phật 2028.">
+<link rel="icon" href="assets/lotus.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Philosopher:wght@400;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p id="demo" class="demo" hidden>Chế độ dùng thử: dữ liệu chỉ lưu trên máy này. Xem HUONG_DAN.md để kết nối Google Sheet.</p>
+
+<header class="top">
+  <h1>Bank Công Đức Lớp thầy Bảo</h1>
+  <nav>
+    <a href="#nguyen">Văn phát nguyện</a>
+    <a href="kinh_vo_luong_tho.pdf" target="_blank" rel="noopener">Đọc kinh (PDF)</a>
+  </nav>
+</header>
+
+<main>
+  <section class="stage" aria-label="Tổng số biến và các thành viên">
+    <ul class="side left" id="left" aria-label="Thành viên"></ul>
+    <div class="center">
+      <img src="assets/phat-a-di-da.jpg" width="800" height="1200" alt="Đức Phật A Di Đà">
+      <div class="sum" aria-live="polite">
+        <p class="total"><b id="total">…</b><span>/ <span id="goal">1.000</span> biến</span></p>
+        <div class="bar" id="bar" role="progressbar" aria-valuemin="0" aria-label="Tiến độ chung"><i></i></div>
+        <p class="pace" id="pace">Đang tải số biến…</p>
+      </div>
+      <div class="act">
+        <button class="primary" id="openRecord">Ghi 1 biến đã tụng</button>
+        <button id="openRegister">Đăng ký tham gia</button>
+      </div>
+      <p class="hello" id="hello" hidden></p>
+      <p class="err" id="loadErr" role="alert" hidden></p>
+    </div>
+    <ul class="side right" id="right" aria-label="Thành viên (tiếp)"></ul>
+    <p class="empty" id="empty" hidden>Chưa có thành viên. Xin bấm Đăng ký tham gia để là người đầu tiên.</p>
+  </section>
+
+  <section class="vow" id="nguyen">
+    <h2>Văn phát nguyện trì tụng Kinh Vô Lượng Thọ</h2>
+    <div class="cols">
+      <div>
+        <p class="homage">Nam-mô Thập Phương Thường Trụ Tam Bảo <em>tác đại chứng minh.</em></p>
+        <p class="homage">Nam-mô Trung Thiên Giáo Chủ Điều Ngự Bổn Sư Thích Ca Mâu Ni Phật <em>tác đại chứng minh.</em></p>
+        <p class="homage">Nam-mô Lạc Bang Giáo Chủ Đại Từ Bi Phụ A Di Đà Phật <em>tác đại chứng minh.</em></p>
+        <p>Chúng con cung kính nghe rằng:</p>
+        <p class="verse">Hào quang chiếu khắp khắp mọi nơi<br>Thấu suốt mười phương rực đất trời<br>Thường soi không rời những sanh chúng<br>Niệm Phật Di Đà tội tội vơi.</p>
+        <p>Duyên nay tại cõi nước (Việt Nam/Hoa Kỳ/Canada), tỉnh… thành phố…, đệ tử con tên … Pháp danh <span id="vowName">…</span> thành tâm cung đối trước Phật đài chí thành phát nguyện thọ trì <strong>1,000 biến Kinh Đại Thừa Vô Lượng Thọ Trang Nghiêm Thanh Tịnh Bình Đẳng Giác</strong> xin hồi hướng đến chuyến <strong>‘Hành Trình Về Đất Phật - Năm 2028’</strong> cùng quý vị huynh đệ tỷ muội gần xa sớm được thành tựu như ý nguyện.</p>
+      </div>
+      <div>
+        <p class="verse">Xứ Ấn - Tây Á vang danh, nơi Đại Thừa Phật-giáo có mặt.<br>Kia hang Phật động, Ajanta mấy độ thiên sử hoài lưu.</p>
+        <p>Ngưỡng mong Đại Giác Từ Hàng chứng minh gia hộ:</p>
+        <p class="verse">Nhân thành tựu - Duyên thành tựu - Phương tiện thành tựu.</p>
+        <p>Để hàng đệ tử chúng con được tận mặt diện kiến kỳ quan thánh địa, tăng trưởng tín tâm, vững lòng tu học.</p>
+        <p>Nguyện cho:</p>
+        <p class="verse">Thế giới hoà bình, gần xa lợi lạc.<br>Kẻ mất siêu thăng, người còn thanh thản.<br>Thân sơ thù bạn, đồng chứng nê-hoàn,<br>đồng đến Lạc Bang, đồng viên chủng trí.</p>
+        <p class="homage">Nam-mô Chứng Minh Sư Bồ-tát Ma-ha-tát.</p>
+        <p class="homage">Nam-mô Thường Tinh Tấn Bồ-tát Ma-ha-tát.</p>
+        <p class="homage">Nam-mô Tịnh Độ Phẩm Bồ-tát Ma-ha-tát.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="log">
+    <h2>Các biến vừa ghi</h2>
+    <ul id="recent"></ul>
+  </section>
+</main>
+
+<footer>Nam-mô A Di Đà Phật. Hình Phật: loiphatday.org. Kinh do Đạo Tràng Liên Hoa ấn tống.</footer>
+
+<dialog id="dlgRegister" aria-labelledby="hReg">
+  <form id="fRegister">
+    <h2 id="hReg">Đăng ký tham gia</h2>
+    <label for="rName">Pháp danh</label>
+    <input id="rName" required maxlength="40" autocomplete="nickname">
+    <label for="rEmail">Email</label>
+    <input id="rEmail" type="email" required maxlength="120" autocomplete="email">
+    <p class="hint">Pháp danh hiện trên trang. Email được giữ kín, dùng để nhận ra quý vị khi ghi biến.</p>
+    <p class="err" role="alert" hidden></p>
+    <div class="act"><button class="primary">Đăng ký</button><button type="button" data-close>Đóng</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlgRecord" aria-labelledby="hRec">
+  <form id="fRecord">
+    <h2 id="hRec">Ghi 1 biến đã tụng</h2>
+    <label for="cDate">Ngày hoàn thành</label>
+    <input id="cDate" type="date" required min="2020-01-01">
+    <label for="cEmail">Email đã đăng ký</label>
+    <input id="cEmail" type="email" required maxlength="120" autocomplete="email">
+    <p class="err" role="alert" hidden></p>
+    <div class="act"><button class="primary">Ghi nhận</button><button type="button" data-close>Đóng</button></div>
+  </form>
+</dialog>
+
+<dialog id="dlgUndo" aria-labelledby="hUndo">
+  <form id="fUndo">
+    <h2 id="hUndo">Xoá biến này?</h2>
+    <p id="undoText"></p>
+    <p class="err" role="alert" hidden></p>
+    <div class="act"><button class="primary">Xoá</button><button type="button" data-close>Giữ lại</button></div>
+  </form>
+</dialog>
+
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
