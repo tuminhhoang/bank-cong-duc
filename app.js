@@ -100,6 +100,11 @@
   }
 
   function render() {
+    // Trình duyệt nhớ một người mà Sheet không có: quên đi và mở lại nút Đăng ký
+    if (state && me && !state.members.some(m => m.id === me.id)) {
+      $('rName').value = me.name; $('rEmail').value = me.email;
+      me = null; pending = null; store.del(ME);
+    }
     const name = state?.members.find(m => m.id === me?.id)?.name || me?.name;
     $('hello').hidden = !me;
     if (me) {
